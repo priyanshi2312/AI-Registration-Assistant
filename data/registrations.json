@@ -1,0 +1,102 @@
+[
+    {
+        "registration_id": "REG8948",
+        "name": "priyanhi trehan",
+        "email": "priyanshi@gmail.com",
+        "phone": "1234567895",
+        "college": "Maharaja Surajmal Institute of Technology",
+        "branch": "IT",
+        "year": "3",
+        "skills": "C++,SQL,DBMS,Python"
+    },
+    {
+        "registration_id": "REG1258",
+        "name": "saanvi trehan",
+        "email": "saanvi@gmail.com",
+        "phone": "2341567894",
+        "college": "IIT Bombay",
+        "branch": "CSE",
+        "year": "1",
+        "skills": "C++,python"
+    },
+    {
+        "registration_id": "REG8316",
+        "name": "priyanshi ",
+        "email": "abc@gmail.com",
+        "phone": "23456789973",
+        "college": "ghhio",
+        "branch": "vgugui",
+        "year": "jkkk",
+        "skills": "hjhh,jggu"
+    },
+    {
+        "registration_id": "REG1938",
+        "name": "priyanshi trehan",
+        "email": "abc@gmail.com",
+        "phone": "1234567892",
+        "college": "MSIT",
+        "branch": "IT",
+        "year": "3",
+        "skills": "C++,SQL,DBMS,Python"
+    },
+    {
+        "registration_id": "REG1138",
+        "name": "Saanvi trehan",
+        "email": "saanvi@gmail.cvom",
+        "phone": "4321567890",
+        "college": "IIT Bombay",
+        "branch": "CSE",
+        "year": "2",
+        "skills": "Python,DBMS"
+    },
+    {
+        "registration_id": "REG5803",
+        "name": "Rubi Trehan",
+        "email": "Rubitrehan@gmail.com",
+        "phone": "1234567896",
+        "college": "IIT Delhi",
+        "branch": "CSE",
+        "year": "2",
+        "skills": "DBMS,SQL"
+    },
+    {
+        "registration_id": "REG5738",
+        "name": "Rajeev Trehan",
+        "email": "rajeevtrehan@gmail.com",
+        "phone": "1234567898",
+        "college": "IIT Delhi",
+        "branch": "CSE",
+        "year": "2",
+        "skills": "DBMS,SQL,Python,C,C++,Java"
+    },
+    {
+        "registration_id": "REG1007",
+        "name": "ram",
+        "email": "ram@gmail.com",
+        "phone": "2345678998",
+        "college": "IIT Guwahati",
+        "branch": "CS",
+        "year": "2",
+        "skills": "C++"
+    },
+    {
+        "registration_id": "REG9625",
+        "name": "sita",
+        "email": "sita@gmail.com",
+        "phone": "6789678954",
+        "college": "IIT Delhi",
+        "branch": "IT",
+        "year": "2",
+        "skills": "C++"
+    },
+    {
+        "registration_id": "REG8317",
+        "name": "Saanvi",
+        "email": "Saanvi15@gmail.com",
+        "phone": "1234567895",
+        "college": "IIT Bombay",
+        "branch": "CS",
+        "year": "1",
+        "skills": "C++,Java,SQL,DBMS,Python,C,OS,CN"
+    }
+]

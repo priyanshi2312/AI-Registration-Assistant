@@ -1,0 +1,116 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good Morning",
+        "Good Evening",
+        "Hi there"
+      ],
+      "responses": [
+        "Hello! 👋 Welcome to the AI Registration Assistant.",
+        "Hi! I'm here to help you with your internship registration.",
+        "Welcome! How can I assist you today?"
+      ]
+    },
+
+    {
+      "tag": "register",
+      "patterns": [
+        "I want to register",
+        "Register me",
+        "I want to apply",
+        "Start registration",
+        "Enroll me",
+        "Can I register?"
+      ],
+      "responses": [
+        "Sure! Let's begin your registration."
+      ]
+    },
+
+    {
+      "tag": "deadline",
+      "patterns": [
+        "What is the last date?",
+        "Registration deadline",
+        "When is registration closing?",
+        "Last date",
+        "Deadline"
+      ],
+      "responses": [
+        "The registration deadline will be announced on the official registration portal."
+      ]
+    },
+
+    {
+      "tag": "eligibility",
+      "patterns": [
+        "Who can apply?",
+        "Eligibility",
+        "Am I eligible?",
+        "Can first year students apply?",
+        "Requirements"
+      ],
+      "responses": [
+        "Students from all branches and all years are eligible to apply."
+      ]
+    },
+
+    {
+      "tag": "duration",
+      "patterns": [
+        "Internship duration",
+        "How long is the internship?",
+        "Duration",
+        "How many weeks?"
+      ],
+      "responses": [
+        "The internship duration is mentioned in the official internship guidelines."
+      ]
+    },
+
+    {
+      "tag": "skills",
+      "patterns": [
+        "Required skills",
+        "Do I need Python?",
+        "Skills required",
+        "Prerequisites"
+      ],
+      "responses": [
+        "Basic knowledge of Python is recommended, but beginners are also welcome."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "Appreciate it"
+      ],
+      "responses": [
+        "You're welcome! 😊 Happy to help."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Exit",
+        "Quit"
+      ],
+      "responses": [
+        "Goodbye! Best of luck with your internship. 👋"
+      ]
+    }
+  ]
+}
